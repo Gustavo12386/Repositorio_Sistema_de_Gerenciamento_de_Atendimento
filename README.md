@@ -6,7 +6,7 @@
 ## Divisão do Sistema
 O sistema é estruturado em um subsistema de microsserviços, responsável por processar e enviar as informações de forma assíncrona, utilizando mensageria para garantir a comunicação entre os serviços.
 
-## Link dos Repositorios
+## Repositorio
 - BackEnd: https://github.com/Gustavo12386/Repositorio_Sistema_de_Gerenciamento_de_Atendimento_Backend
 
 ## Autor
